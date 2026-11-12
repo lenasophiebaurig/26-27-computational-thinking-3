@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Schwäbisch Gmünd",
+    "lat": 48.8,
+    "lon": 9.79,
+    "population": 63930
+  },
+  {
+    "name": "Tübingen",
+    "lat": 48.52,
+    "lon": 9.06,
+    "population": 94364
+  },
+  {
+    "name": "Nuuk",
+    "lat": 64.18,
+    "lon": -51.74,
+    "population": 20298
+  },
+  {
+    "name": "Reykjavík",
+    "lat": 64.15,
+    "lon": -21.94,
+    "population": 138753
+  },
+  {
+    "name": "Lissabon",
+    "lat": 38.72,
+    "lon": -9.17,
+    "population": 658236
+  }, 
+  {
+    "name": "Kyoto",
+    "lat": 35.01,
+    "lon": 135.77,
+    "population": 1431419
+  },
+  {
+    "name": "Manaus",
+    "lat": -3.13,
+    "lon": -60.02,
+    "population": 2303732
+  }, 
+  {
+    "name": "New York",
+    "lat": 40.71,
+    "lon": -74.01,
+    "population": 8584629
+  },
+  {
+    "name": "Paris",
+    "lat": 48.86,
+    "lon": 2.35,
+    "population": 2047602
+  },
+  {
+    "name": "Athen",
+    "lat": 37.98,
+    "lon": 23.73,
+    "population": 643452
+  }
+]
