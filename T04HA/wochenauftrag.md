@@ -44,7 +44,9 @@ const ZOOMPUNKT = { lat: …, lon: … };
 Eine neue `ENTSCHEIDUNGEN.md` in `T04`.
 
 1. Wie funktionieren Ausschnitt und Zoom?
+ 
 2. Welche Stolpersteine gab es bei der Umsetzung?
+
 3. Was ist dir unklar geblieben?
 
 ### 6 — Abgabe

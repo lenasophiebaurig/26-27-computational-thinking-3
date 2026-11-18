@@ -1,8 +1,19 @@
 const sliderBreite = document.querySelector("#breite");
+const sliderZoom = document.querySelector("#zoom");
 console.log(sliderBreite);
 
-// const AUSSCHNITT = { west: -180, ost: 180, nord: 90, sued: -90 }; // Ganze Welt
-const AUSSCHNITT = { west: -10, ost: 40, nord: 60, sued: 30 }; // Europa
+const ZOOM_PUNKT = { lon: 9.79, lat: 48.8 }; // Schwäbisch Gmünd
+
+function ausschnittFuerZoom(zoom) {
+  const breiteGrad = 360 / zoom;
+  const hoeheGrad = 180 / zoom;
+  return {
+    west: ZOOM_PUNKT.lon - breiteGrad / 2,
+    ost: ZOOM_PUNKT.lon + breiteGrad / 2,
+    nord: ZOOM_PUNKT.lat + hoeheGrad / 2,
+    sued: ZOOM_PUNKT.lat - hoeheGrad / 2,
+  };
+}
 
 function lonZuX(lon, breite, ausschnitt) {
   return ((lon - ausschnitt.west) / (ausschnitt.ost - ausschnitt.west)) * breite;
@@ -38,6 +49,7 @@ const BASIS_VERSATZ = 4; // vertikaler Ausgleich für seitlich zentrierte Labels
 function zeichnen() {
   const breite = Number(sliderBreite.value);
   const hoehe = breite / 2;
+  const AUSSCHNITT = ausschnittFuerZoom(Number(sliderZoom.value));
 
   const platzierteBeschriftungen = [];
 
@@ -95,6 +107,7 @@ function zeichnen() {
 }
 
 sliderBreite.addEventListener("input", zeichnen);
+sliderZoom.addEventListener("input", zeichnen);
 zeichnen();
 
 // Hilfsfunktionen für die Beschriftungspositionierung
