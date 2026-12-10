@@ -2,11 +2,11 @@
 // Neu: <ol id="liste"> in index.html. zeichnen() schreibt die Liste jedes Mal neu.
 
 import { lonZuX, latZuY, zoomeAusschnitt } from "./projektion.js";
-import { entfernung, orteImUmkreis, nachEntfernung } from "./entfernung.js";
-
-import { findeBeschriftungsPosition } from "./beschriftung.js";
-import { berechneKreisradius } from "./kreisgroesse.js";
 import { holePolygone } from "./laender.js";
+
+import { entfernung, orteImUmkreis, nachEntfernung } from "./entfernung.js";
+import { berechneKreisradius } from "./kreisgroesse.js";
+import { findeBeschriftungsPosition } from "./beschriftung.js";
 
 const AUSSCHNITT = { west: -180, ost: 180, nord: 90, sued: -90 };
 const ZOOMPUNKT = { lat: 48.8, lon: 9.79 }; // Schwäbisch Gmünd
@@ -54,7 +54,7 @@ function zeichnen() {
   <rect width="${breite}" height="${hoehe}" fill="#e9e5dd" stroke="#d7d2c9"/>`;
 
   // Echte Länderflächen zeichnen
-for (const feature of laender.features) {
+  for (const feature of laender.features) {
   const polygons = holePolygone(feature);
 
   for (const polygon of polygons) {
